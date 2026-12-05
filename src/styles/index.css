@@ -1,0 +1,129 @@
+@import "tailwindcss";
+@import "@fontsource-variable/archivo/wdth.css";
+@import "@fontsource-variable/geist";
+
+@theme {
+  --color-ink: #050a1f;
+  --color-slate: #0b1744;
+  --color-line: #243a80;
+  --color-bone: #f2f7ff;
+  --color-mist: #b6c6f2;
+  --color-sky: #47c8ff;
+  --color-cobalt: #0f5bff;
+  --color-danger: #ffc2b8;
+  --font-display: "Archivo Variable", system-ui, sans-serif;
+  --font-sans: "Geist Variable", system-ui, sans-serif;
+  --ease-lens: cubic-bezier(.2,.7,.1,1);
+}
+
+@layer base {
+  html { background: var(--color-ink); }
+  body { background: var(--color-ink); color: var(--color-bone); font-family: var(--font-sans); font-size: 1.125rem; line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+  h1, h2, h3 { font-family: var(--font-display); font-weight: 750; font-stretch: 118%; letter-spacing: -0.022em; line-height: 1; text-wrap: balance; }
+  .font-display { font-stretch: 118%; }
+  p { text-wrap: pretty; }
+  :focus-visible { outline: 2px solid var(--color-sky); outline-offset: 3px; }
+  .light :focus-visible { outline-color: var(--color-cobalt); }
+  ::selection { background: var(--color-sky); color: var(--color-ink); }
+  button { cursor: pointer; }
+}
+
+@layer components {
+  .wrap { width: 100%; max-width: 92rem; margin-inline: auto; padding-inline: clamp(1.25rem, 4vw, 3.5rem); }
+  .section { padding-block: clamp(5rem, 11vw, 10rem); }
+  .light { background: var(--color-bone); color: var(--color-ink); }
+  .h-hero { font-size: clamp(2.6rem, 6.1vw, 6.25rem); line-height: .96; }
+  .h-page { font-size: clamp(2.35rem, 5.6vw, 5.25rem); line-height: .98; }
+  .h-sec { font-size: clamp(2rem, 4.2vw, 4rem); line-height: 1; }
+  .h-sub { font-size: clamp(1.4rem, 2.3vw, 2.1rem); line-height: 1.1; }
+  .lede { font-size: clamp(1.125rem, 1.5vw, 1.375rem); line-height: 1.5; max-width: 36rem; }
+
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .65rem; min-height: 3.25rem; padding: .75rem 1.6rem; border-radius: 99px; font-weight: 500; border: 1px solid transparent; position: relative; overflow: hidden; isolation: isolate; transition: color .35s var(--ease-lens), border-color .35s; }
+  .btn::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; transform: translateY(101%); transition: transform .45s var(--ease-lens); }
+  .btn:hover::before, .btn:focus-visible::before { transform: none; }
+  .btn svg { transition: transform .35s var(--ease-lens); }
+  .btn:hover svg { transform: translate(2px,-2px); }
+  .btn-solid { background: var(--color-sky); color: var(--color-ink); }
+  .btn-solid::before { background: var(--color-bone); }
+  .btn-line { border-color: color-mix(in srgb, currentColor 35%, transparent); }
+  .btn-line::before { background: var(--color-bone); }
+  .btn-line:hover, .btn-line:focus-visible { color: var(--color-ink); border-color: var(--color-bone); }
+  .light .btn-solid { background: var(--color-ink); color: var(--color-bone); }
+  .light .btn-solid::before { background: var(--color-cobalt); }
+  .light .btn-line::before { background: var(--color-ink); }
+  .light .btn-line:hover, .light .btn-line:focus-visible { color: var(--color-bone); border-color: var(--color-ink); }
+  .btn:disabled { opacity: .6; cursor: wait; }
+
+  .ulink { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .35s var(--ease-lens); padding-bottom: 2px; }
+  .ulink:hover, .ulink:focus-visible, .ulink[aria-current="page"] { background-size: 100% 1px; }
+  .tag { display: inline-block; border: 1px solid color-mix(in srgb, currentColor 30%, transparent); border-radius: 99px; padding: .15rem .75rem; font-size: .8125rem; }
+  .todo { border: 1px dashed color-mix(in srgb, currentColor 45%, transparent); border-radius: .5rem; padding: .85rem 1rem; font-size: .9375rem; }
+
+  .field label, .field legend { display: block; font-size: .9375rem; margin-bottom: .35rem; color: var(--color-mist); }
+  .field input:not([type=radio]), .field select, .field textarea { width: 100%; background: transparent; border: 0; border-bottom: 1px solid #5a74c4; padding: .7rem 0; font-size: 1.125rem; color: var(--color-bone); border-radius: 0; transition: border-color .25s; }
+  .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--color-sky); }
+  .field select option { background: var(--color-slate); }
+  .field [aria-invalid="true"] { border-color: var(--color-danger) !important; }
+  .field .err { color: var(--color-danger); font-size: .875rem; margin-top: .35rem; }
+}
+
+/* One orchestrated load moment: the headline comes into focus. */
+@keyframes focus-in { from { filter: blur(18px); opacity: .15; transform: translateY(.12em); } to { filter: blur(0); opacity: 1; transform: none; } }
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@keyframes float { 50% { transform: translateY(-16px) rotate(1.5deg); } }
+@keyframes marquee { to { transform: translateX(-50%); } }
+@keyframes page { from { opacity: 0; } to { opacity: 1; } }
+.focus-in { animation: focus-in 1.15s var(--ease-lens) both; }
+.rise { animation: rise .9s var(--ease-lens) both; }
+.float { animation: float 11s ease-in-out infinite; }
+.marquee { animation: marquee 38s linear infinite; }
+.marquee-box:hover .marquee, .marquee-box.paused .marquee { animation-play-state: paused; }
+.page-in { animation: page .45s ease both; }
+
+/* Scroll reveals only apply when JavaScript is running, so content is never trapped invisible. */
+.js .reveal { clip-path: inset(0 0 100% 0); transform: translateY(24px); transition: clip-path 1s var(--ease-lens), transform 1s var(--ease-lens); }
+.js .reveal.in { clip-path: inset(-10% -5% -10% -5%); transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+  .js .reveal { clip-path: none; transform: none; }
+}
+
+/* Brand layer: electric-blue depth, cursor light, ribbons, the portrait comparison and Swiper skins. */
+.aurora { background:
+  radial-gradient(60rem 40rem at 85% 10%, rgb(15 91 255 / .7), transparent 65%),
+  radial-gradient(45rem 35rem at 0% 90%, rgb(71 200 255 / .28), transparent 65%); }
+.glow { background: radial-gradient(28rem circle at var(--gx, 70%) var(--gy, 35%), rgb(71 200 255 / .22), transparent 65%); }
+.btn-solid { background-image: linear-gradient(100deg, #47c8ff, #8fe0ff); }
+.light .btn-solid { background-image: linear-gradient(100deg, #0a47d1, #0f5bff); color: #fff; }
+.light .btn-solid::before { background: var(--color-ink); }
+.marquee-box:hover .marquee, .marquee-box.paused .marquee { animation-play-state: paused; }
+@keyframes marquee-back { from { transform: translateX(-50%); } to { transform: none; } }
+.marquee-back { animation: marquee-back 44s linear infinite; }
+.marquee-box:hover .marquee-back, .marquee-box.paused .marquee-back { animation-play-state: paused; }
+@keyframes bob { 50% { transform: translateY(-12px); } }
+.bob { animation: bob 6s ease-in-out infinite; }
+.progress { position: fixed; inset: 0 0 auto; height: 3px; z-index: 60; transform-origin: 0 50%; background: linear-gradient(90deg, #0f5bff, #47c8ff); }
+
+/* The comparison slider is a real range input laid over the jacket. */
+.compare { appearance: none; -webkit-appearance: none; background: transparent; touch-action: pan-y; cursor: ew-resize; }
+.compare::-webkit-slider-thumb { -webkit-appearance: none; width: 3rem; height: 100%; opacity: 0; }
+.compare::-moz-range-thumb { width: 3rem; height: 12rem; opacity: 0; border: 0; }
+.compare:focus-visible { outline: none; }
+.compare:focus-visible ~ .knob span { outline: 3px solid #fff; outline-offset: 3px; }
+.swiper { overflow: hidden; }
+.show .swiper { overflow: visible; }
+.show .swiper-slide { width: min(78vw, 62rem); }
+.show .slide-card { transition: transform .7s var(--ease-lens), opacity .7s; transform: scale(.86); opacity: .75; }
+.show .swiper-slide-active .slide-card { transform: none; opacity: 1; }
+.deck .swiper { overflow: visible; }
+.deck .swiper-slide { width: min(82vw, 25rem); height: auto; }
+.stack .swiper { width: min(76vw, 40rem); overflow: visible; }
+.stack .swiper-slide { border-radius: 1.5rem; overflow: hidden; }
+.ctrl { display: grid; place-items: center; width: 3.25rem; height: 3.25rem; border-radius: 99px; border: 1px solid color-mix(in srgb, currentColor 35%, transparent); transition: background .3s, color .3s; }
+.ctrl:hover { background: var(--color-sky); color: var(--color-ink); border-color: var(--color-sky); }
+.ctrl:disabled { opacity: .35; pointer-events: none; }
+.swiper-scrollbar { position: relative; height: 4px; border-radius: 9px; background: rgb(255 255 255 / .16); }
+.swiper-scrollbar-drag { height: 100%; border-radius: 9px; background: linear-gradient(90deg, #0f5bff, #47c8ff); cursor: grab; }
+/* The service scrollbar lives outside its slider, so keep it in normal flow. */
+.deck .swiper-scrollbar.deck-bar { position: relative; inset: auto; width: 100%; height: 6px; padding: 0; }

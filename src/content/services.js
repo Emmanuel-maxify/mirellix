@@ -1,0 +1,48 @@
+export const services = [
+  {
+    slug: 'website-design-development', art: 's-web', title: 'Website design and development', short: 'Websites',
+    line: 'Business websites, landing pages, corporate sites and digital platforms that explain what you do and make the next step easy.',
+    seoTitle: 'Website design and development services',
+    includes: ['Business and corporate websites', 'Landing pages', 'Digital platforms', 'Content structure and on-page SEO', 'Responsive, accessible build', 'Launch and handover'],
+    goodFor: 'You are launching, or your current site no longer reflects the business.',
+    needs: ['What the business does and who it serves', 'The action you want visitors to take', 'Any existing content, brand files and hosting details'],
+    related: 'northquay-freight-website',
+  },
+  {
+    slug: 'brand-identity-design', art: 's-brand', title: 'Brand identity and creative design', short: 'Brand identity',
+    line: 'Logos, visual identities, brand systems and marketing materials that stay recognisable wherever they appear.',
+    seoTitle: 'Brand identity design services',
+    includes: ['Logo and wordmark', 'Colour and typography system', 'Brand guidelines', 'Marketing materials', 'Packaging concepts', 'Social media templates'],
+    goodFor: 'You are naming your look for the first time, or it has drifted into several versions.',
+    needs: ['What you offer and what makes it different', 'Where the brand will appear', 'Anything you want to keep'],
+    related: 'sunmade-brand-identity',
+  },
+  {
+    slug: 'ui-ux-design', art: 's-uiux', title: 'UI/UX design', short: 'UI/UX design',
+    line: 'Research, wireframes, interface design, prototypes and design systems for products people can use without a manual.',
+    seoTitle: 'UI/UX design services',
+    includes: ['User research', 'User flows and wireframes', 'Interface design', 'Clickable prototypes', 'Usability testing', 'Design system'],
+    goodFor: 'You are planning an app or platform, or people struggle with the one you have.',
+    needs: ['The main tasks users must complete', 'Access to a few real or likely users', 'Technical constraints you already know'],
+    related: 'alder-hall-admissions',
+  },
+  {
+    slug: 'digital-strategy-research', art: 's-strategy', title: 'Digital strategy and research', short: 'Strategy and research',
+    line: 'Opportunity assessments, business research and practical recommendations before you spend on building.',
+    seoTitle: 'Digital strategy and research services',
+    includes: ['Digital opportunity assessment', 'Business and audience research', 'Competitor review', 'Current website and channel review', 'Prioritised recommendations', 'Roadmap'],
+    goodFor: 'You know something should improve online but not what to do first.',
+    needs: ['Your business goals', 'Access to current channels and any data', 'The decisions the research should support'],
+    related: 'clearbook-bookkeeping-app',
+  },
+  {
+    slug: 'digital-content-marketing', art: 's-content', title: 'Digital content and marketing', short: 'Content and marketing',
+    line: 'Social creatives, digital communication and visual content with a consistent voice and look.',
+    seoTitle: 'Digital content and marketing design services',
+    includes: ['Social media creatives', 'Campaign visuals', 'Content planning', 'Presentation and pitch design', 'Email graphics', 'Reusable templates'],
+    goodFor: 'You publish regularly and want it to look and sound like one organisation.',
+    needs: ['Your channels and publishing rhythm', 'Brand files', 'Upcoming launches or events'],
+    related: 'sunmade-brand-identity',
+  },
+]
+export const getService = (slug) => services.find((s) => s.slug === slug)
