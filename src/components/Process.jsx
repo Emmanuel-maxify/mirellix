@@ -15,7 +15,7 @@ export default function Process({ heading = true, cta = true }) {
   return (
     <section className="light section" aria-label="Our approach">
       <div className="wrap">
-        {heading && <Reveal as="h2" className="h-sec mb-12 max-w-4xl">Four moves. No mystery.</Reveal>}
+        {heading && <Reveal as="h2" className="h-sec mb-12 max-w-4xl">Four stages. No mystery.</Reveal>}
         <div className="grid gap-8 lg:grid-cols-2 lg:gap-20">
           <div aria-hidden="true" className="hidden lg:block">
             <div className="sticky top-[14vh] flex h-[72vh] flex-col justify-between overflow-hidden rounded-3xl bg-gradient-to-br from-[#0f5bff] to-[#071650] p-8 text-bone">
@@ -37,7 +37,7 @@ export default function Process({ heading = true, cta = true }) {
             ))}
           </ol>
         </div>
-        {cta && <div className="mt-8 flex justify-end"><Button to="/approach" line>See how we work</Button></div>}
+        {cta && <div className="mt-8 flex justify-end"><Button to="/approach" line>How we work</Button></div>}
       </div>
     </section>
   )

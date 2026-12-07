@@ -28,11 +28,12 @@ export default function Founder({ cta = true }) {
       <div className="wrap grid items-center gap-14 lg:grid-cols-2 lg:gap-24">
         <Portrait />
         <div>
-          <Reveal as="h2" className="h-sec">You deal with a person, not a ticket queue.</Reveal>
-          <p className="lede mt-8">{founder.intro}</p>
-          <p className="mt-8 max-w-xl text-mist">{founder.philosophy}</p>
+          <Reveal as="h2" className="h-sec">The person you brief is the person who builds it.</Reveal>
+          <p className="lede mt-8">{founder.homeIntro}</p>
+          {founder.homeStory.map((t) => <p key={t} className="mt-5 max-w-xl text-mist">{t}</p>)}
+          <p className="mt-6 max-w-xl text-bone">{founder.homePhilosophy}</p>
           <ul className="mt-8 flex flex-wrap gap-2" aria-label="Values">{founder.values.map((v) => <li key={v} className="tag !px-4 !py-1.5 !text-[.9375rem]">{v}</li>)}</ul>
-          {cta && <div className="mt-10"><Button to="/about" line>Read the studio story</Button></div>}
+          {cta && <div className="mt-10"><Button to="/about" line>About the studio</Button></div>}
         </div>
       </div>
     </section>

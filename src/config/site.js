@@ -20,6 +20,8 @@ export const site = {
   ],
 }
 
+export const whatsappLabel = site.whatsapp.replace(/^(\d{3})(\d{3})(\d{3})(\d{4})$/, '+$1 $2 $3 $4')
+
 export const nav = [
   { label: 'Home', to: '/' },
   { label: 'Work', to: '/work' },

@@ -72,7 +72,7 @@ export default function Hero() {
             </h1>
           </div>
           <div className="rise order-3 py-8 lg:py-0" style={{ animationDelay: '.5s' }}>
-            <p className="lede text-mist lg:mt-7">Mirellix is a design and build studio in Nigeria. We make websites, brand identities and digital products that show the real quality of your business, so the right customers trust you before they get in touch.</p>
+            <p className="lede text-mist lg:mt-7">Mirellix is a design and build studio. We make websites, brand identities and product interfaces that look as capable as the business behind them.</p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Button to="/contact">Start a project</Button>
               <Button to="/work" line icon={false}>See the work</Button>

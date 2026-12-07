@@ -2,6 +2,7 @@ export const services = [
   {
     slug: 'website-design-development', art: 's-web', title: 'Website design and development', short: 'Websites',
     line: 'A website that explains what you do in five seconds and makes calling you the obvious next step. Business sites, landing pages and full platforms.',
+    deckLine: 'Business sites, landing pages and web platforms that say what you do in the first screen and make the next step obvious.',
     linkLabel: 'See how websites work',
     headline: 'A website that explains you in five seconds.',
     intro: 'Visitors decide quickly whether a business is credible. We design and build business websites, landing pages and digital platforms that answer the first questions fast (what do you do, is it for me, what do I do next) and make the next step easy.',
@@ -16,6 +17,7 @@ export const services = [
   {
     slug: 'brand-identity-design', art: 's-brand', title: 'Brand identity and creative design', short: 'Brand identity',
     line: 'A logo, colours and type that look like one business wherever they appear: on a phone, a shopfront, a pouch or an invoice.',
+    deckLine: 'Logos, colour and type systems, and the guidelines that keep a brand recognisable on a sign, a social post and a screen.',
     linkLabel: 'See how branding works',
     headline: 'One business. One look. Everywhere.',
     intro: 'A brand is not a logo. It is whether your invoice, your social post and your shopfront look like they came from the same business. We build identities that stay recognisable wherever they appear, and show you how to use them.',
@@ -30,6 +32,7 @@ export const services = [
   {
     slug: 'ui-ux-design', art: 's-uiux', title: 'UI/UX design', short: 'UI/UX design',
     line: 'Interfaces people can use without a manual. Research, wireframes, prototypes and design systems for apps and dashboards.',
+    deckLine: 'Flows, wireframes, interfaces and prototypes for products people can use without a manual, tested with the people who will use them.',
     linkLabel: 'See how product design works',
     headline: 'Products people can use without a manual.',
     intro: 'If users need instructions, the design has not finished its job. We research how people work, sketch the flow, design the screens and test the prototype before anyone writes code, so mistakes are cheap to fix.',
