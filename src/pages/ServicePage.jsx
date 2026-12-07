@@ -16,18 +16,18 @@ export default function ServicePage() {
         <div>
           <Breadcrumbs trail={[['Services', '/services'], [s.short, `/services/${s.slug}`]]} />
           <h1 className="h-page focus-in">{s.title}</h1>
-          <p className="lede rise mt-8 text-mist">{s.line}</p>
-          <div className="mt-10 flex flex-wrap items-center gap-4"><Button to="/contact">Enquire about this</Button><AddToBrief slug={s.slug} title={s.title} /></div>
+          <p className="lede rise mt-8">{s.headline}</p>
+          <p className="rise mt-5 max-w-xl text-mist">{s.intro}</p>
+          <div className="mt-10 flex flex-wrap items-center gap-4"><Button to="/contact">{s.cta}</Button><AddToBrief slug={s.slug} title={s.title} /></div>
         </div>
         <Art name={s.art} eager className="float h-auto w-full max-w-sm justify-self-center" />
       </header>
       <section className="light section">
         <div className="wrap grid gap-14 lg:grid-cols-2">
-          <div><h2 className="h-sub">What it can include</h2><ul className="mt-8 border-t border-ink/20">{s.includes.map((x) => <li key={x} className="border-b border-ink/20 py-4 font-display text-2xl">{x}</li>)}</ul></div>
+          <div><h2 className="h-sub">What we make</h2><ul className="mt-8 border-t border-ink/20">{s.includes.map((x) => <li key={x} className="border-b border-ink/20 py-4 font-display text-2xl">{x}</li>)}</ul></div>
           <div className="space-y-12">
+            <div><h2 className="h-sub">What you get</h2><ul className="mt-5 list-disc space-y-2 pl-5">{s.gets.map((x) => <li key={x}>{x}</li>)}</ul></div>
             <div><h2 className="h-sub">A good fit when</h2><p className="lede mt-5">{s.goodFor}</p></div>
-            <div><h2 className="h-sub">What we will ask you for</h2><ul className="mt-5 list-disc space-y-2 pl-5">{s.needs.map((x) => <li key={x}>{x}</li>)}</ul></div>
-            <div><h2 className="h-sub">Price and timing</h2><p className="mt-5 max-w-lg">Both depend on scope. After a first conversation you get a written proposal with the cost, schedule and what is included.</p><div className="mt-6"><Button to="/approach" line>See how we work</Button></div></div>
           </div>
         </div>
       </section>
@@ -41,7 +41,7 @@ export default function ServicePage() {
         </section>
       )}
       <nav aria-label="Other services" className="wrap border-t border-line py-14"><h2 className="h-sub mb-6">Other services</h2><ul className="flex flex-wrap gap-3">{services.filter((x) => x !== s).map((x) => <li key={x.slug}><Link className="tag !px-5 !py-2 !text-base hover:bg-bone hover:text-ink" to={`/services/${x.slug}`}>{x.short}</Link></li>)}</ul></nav>
-      <Closing />
+      <Closing title="Ready when you are." body="Tell us what you’re building. We reply within one working day with questions, not a sales pitch." label="Add to brief and enquire" />
     </div>
   )
 }

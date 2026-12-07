@@ -30,10 +30,9 @@ export default function Founder({ cta = true }) {
         <div>
           <Reveal as="h2" className="h-sec">You deal with a person, not a ticket queue.</Reveal>
           <p className="lede mt-8">{founder.intro}</p>
-          <p className="todo mt-6 max-w-xl text-mist"><strong className="block font-medium text-sky">Founder story, to be added</strong>{founder.bioPlaceholder}</p>
           <p className="mt-8 max-w-xl text-mist">{founder.philosophy}</p>
           <ul className="mt-8 flex flex-wrap gap-2" aria-label="Values">{founder.values.map((v) => <li key={v} className="tag !px-4 !py-1.5 !text-[.9375rem]">{v}</li>)}</ul>
-          {cta && <div className="mt-10"><Button to="/about" line>About the studio</Button></div>}
+          {cta && <div className="mt-10"><Button to="/about" line>Read the studio story</Button></div>}
         </div>
       </div>
     </section>

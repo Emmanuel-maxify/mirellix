@@ -25,12 +25,14 @@ export default function Footer() {
           <h2 className="mb-4 !font-sans text-sm !tracking-normal text-mist">Contact</h2>
           <ul className="space-y-2">
             <li>{site.email ? <a className="ulink break-all" href={`mailto:${site.email}`}>{site.email}</a> : <span className="text-mist">Email address to be added</span>}</li>
-            <li>{site.whatsapp ? <a className="ulink" href={whatsappLink('Hello Mirellix, I have a project in mind.')} target="_blank" rel="noreferrer">WhatsApp</a> : <span className="text-mist">WhatsApp number to be added</span>}</li>
+            {site.whatsapp && <li><a className="ulink" href={whatsappLink('Hello Mirellix, I have a project in mind.')} target="_blank" rel="noreferrer">WhatsApp</a></li>}
             <li>Based in {site.base}</li>
           </ul>
-          <ul className="mt-6 flex flex-wrap gap-2" aria-label="Social media">
-            {site.socials.map((s) => <li key={s.label}>{s.url ? <a className="tag hover:bg-bone hover:text-ink" href={s.url} target="_blank" rel="noreferrer">{s.label}</a> : <span className="tag border-dashed text-mist" title="Link to be added">{s.label} soon</span>}</li>)}
-          </ul>
+          {site.socials.some((s) => s.url) && (
+            <ul className="mt-6 flex flex-wrap gap-2" aria-label="Social media">
+              {site.socials.filter((s) => s.url).map((s) => <li key={s.label}><a className="tag hover:bg-bone hover:text-ink" href={s.url} target="_blank" rel="noreferrer">{s.label}</a></li>)}
+            </ul>
+          )}
         </div>
       </div>
       <div aria-hidden="true" className="group overflow-hidden pt-4 pb-2 text-center select-none">

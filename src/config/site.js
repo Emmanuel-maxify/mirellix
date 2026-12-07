@@ -6,7 +6,7 @@ export const site = {
   url: (env.VITE_SITE_URL || 'https://www.example.com').replace(/\/$/, ''),
   tagline: 'Look as good as you are.',
   description:
-    'Mirellix is a digital agency that designs and builds websites, brand identities and digital products that reflect the real quality of a business.',
+    'Mirellix is a design and build studio that creates websites, brand identities and digital products that reflect the real quality of a business.',
   base: 'Nigeria',
   email: env.VITE_CONTACT_EMAIL || '',
   whatsapp: env.VITE_WHATSAPP || '',

@@ -37,7 +37,7 @@ export default function Process({ heading = true, cta = true }) {
             ))}
           </ol>
         </div>
-        {cta && <div className="mt-8 flex justify-end"><Button to="/approach" line>How we work</Button></div>}
+        {cta && <div className="mt-8 flex justify-end"><Button to="/approach" line>See how we work</Button></div>}
       </div>
     </section>
   )

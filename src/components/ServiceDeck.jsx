@@ -37,7 +37,7 @@ export default function ServiceDeck() {
                 <p className="mt-3 mb-7 text-ink/85">{s.line}</p>
                 <div className="mt-auto flex flex-wrap items-center gap-x-5 gap-y-3">
                   <AddToBrief slug={s.slug} title={s.title} />
-                  <Link to={`/services/${s.slug}`} className="ulink font-medium" aria-label={`Discover ${s.title}`}>Discover more</Link>
+                  <Link to={`/services/${s.slug}`} className="ulink font-medium" aria-label={`Discover ${s.title}`}>{s.linkLabel}</Link>
                 </div>
               </article>
             </SwiperSlide>
@@ -45,8 +45,8 @@ export default function ServiceDeck() {
         </Swiper>
         <div className="deck-bar swiper-scrollbar mt-12" />
         <div className="mt-8 flex flex-wrap items-center justify-between gap-4">
-          <p role="status" className="text-lg">{items.length ? `${items.length} of ${services.length} services in your brief` : 'Your brief is empty so far.'}</p>
-          <Button to="/contact">{items.length ? 'Continue to enquiry' : 'Not sure? Just ask'}</Button>
+          <p role="status" className="text-lg">{items.length ? `${items.length} of ${services.length} services in your brief` : 'Your brief is empty so far. Tap a service to add it.'}</p>
+          <Button to="/contact">{items.length ? 'Continue to enquiry' : 'Not sure which you need? Ask us'}</Button>
         </div>
       </div>
     </section>

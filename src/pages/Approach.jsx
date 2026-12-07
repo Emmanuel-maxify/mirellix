@@ -3,24 +3,32 @@ import Principles from '../components/Principles'
 import Closing from '../components/Closing'
 import { PageHead } from '../components/ui'
 
-const faqs = [
-  ['What happens after I send an enquiry?', 'We read it, reply with any questions, and suggest a conversation to understand the work before quoting.'],
-  ['What do you need from us?', 'One person who can make decisions, honest information about the business, and timely feedback.'],
-  ['Can we start small?', 'Yes. A research review or a single landing page is a sensible first step.'],
-  ['Do you work outside Nigeria?', 'Yes. The studio is based in Nigeria and can work remotely with teams elsewhere.'],
+const ways = [
+  ['One point of contact.', 'You deal with the person doing the work, not a layer of account managers.'],
+  ['Early and often.', 'You see work in progress, not only the finished piece.'],
+  ['Written decisions.', 'Key choices are recorded so nothing is forgotten or reinterpreted.'],
+  ['Fair handover.', 'You receive the files and notes you need, so you are never locked in.'],
 ]
 export default function Approach() {
   return (
     <>
-      <PageHead trail={[['Approach', '/approach']]} title="Understand first. Then make.">Four stages, each ending in something you can read, click or use.</PageHead>
+      <PageHead trail={[['Approach', '/approach']]} title="Four moves. No mystery.">Good projects are not magic. They are four clear stages, and each one ends with something you can read, click or use. You will always know where we are, what we need from you and what comes next.</PageHead>
       <h2 className="sr-only">The four stages</h2>
       <Process heading={false} cta={false} />
       <Principles />
       <section className="wrap section border-t border-line">
-        <h2 className="h-sec mb-10">Common questions</h2>
-        <div className="border-t border-line">{faqs.map(([q, a]) => <details key={q} className="border-b border-line"><summary className="cursor-pointer py-6 font-display text-2xl hover:text-sky">{q}</summary><p className="lede pb-6 text-mist">{a}</p></details>)}</div>
+        <div className="grid gap-14 lg:grid-cols-2">
+          <div>
+            <h2 className="h-sec mb-10">How we work with you</h2>
+            <ul className="border-t border-line">{ways.map(([t, d]) => <li key={t} className="border-b border-line py-6"><strong className="font-display text-2xl font-medium">{t}</strong><p className="mt-2 text-mist">{d}</p></li>)}</ul>
+          </div>
+          <div>
+            <h2 className="h-sec mb-10">What we need from you</h2>
+            <p className="lede text-mist">A clear contact, honest feedback in good time and access to the people or materials we need. If something is blocking progress, we will tell you plainly and say what would unblock it.</p>
+          </div>
+        </div>
       </section>
-      <Closing title="Ready for stage one?" label="Tell us about the business" />
+      <Closing title="Ready to start with Understand?" body="Send a few honest lines about your business and what you want to change. We reply within one working day." label="Start a project" />
     </>
   )
 }

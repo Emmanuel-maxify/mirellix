@@ -2,7 +2,6 @@ import { useEffect, useRef, useState } from 'react'
 import { animate } from 'motion/react'
 import { projects } from '../content/projects'
 import { process } from '../content/studio'
-import { routes } from '../lib/seo'
 import { useReducedMotionPref } from '../lib/hooks'
 import { Reveal } from './ui'
 
@@ -21,10 +20,10 @@ function Count({ to }) {
 }
 // Only facts a visitor can check. Add client results here once they are real and approved.
 const cards = () => [
-  [projects.length, 'projects you can open and judge for yourself, each labelled concept or internal', 'bg-sky text-ink', 'md:col-span-3'],
-  [routes.length, 'pages on this site, each with its own address, title and description', 'bg-ink text-bone', 'md:col-span-3'],
-  [process.length, 'stages, each ending in something you can read, click or use', 'bg-cobalt text-white', 'md:col-span-4'],
-  [0, 'advertising cookies or trackers here', 'bg-[#cfe0ff] text-ink', 'md:col-span-2'],
+  [projects.length, 'live projects you can open and judge for yourself', 'bg-sky text-ink', 'md:col-span-3'],
+  [process.length, 'stages, each ending in something you can read, click or use', 'bg-ink text-bone', 'md:col-span-3'],
+  [1, 'person you deal with, from first message to launch', 'bg-cobalt text-white', 'md:col-span-4'],
+  [1, 'working day, the most you should wait for a reply', 'bg-[#cfe0ff] text-ink', 'md:col-span-2'],
 ]
 export default function Proof() {
   return (

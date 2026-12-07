@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { motion, useScroll, useTransform } from 'motion/react'
 import { useReducedMotionPref } from '../lib/hooks'
 
-const text = 'Plenty of good businesses look smaller than they are. A dated site, a stretched logo, five different shades of the same brand. We close that gap, honestly.'
+const text = 'Plenty of good businesses look smaller than they are. A dated site, a stretched logo, five different shades of the same brand. Customers judge in seconds, and they judge on what they can see. We close the gap between what you have built and what people see, honestly and without inflating anything.'
 
 function Word({ children, progress, range }) {
   const opacity = useTransform(progress, range, [0.16, 1])

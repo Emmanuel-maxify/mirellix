@@ -19,7 +19,7 @@ function BriefPanel() {
   return (
     <aside aria-labelledby="brief-title" className="rounded-2xl border border-line bg-slate p-6 lg:sticky lg:top-28">
       <h3 id="brief-title" className="text-2xl">Your brief</h3>
-      <p className="mt-1 text-sm text-mist" role="status">{items.length ? `${items.length} of ${services.length} services selected` : 'Add the services you are considering.'}</p>
+      <p className="mt-1 text-sm text-mist" role="status">{items.length ? `${items.length} of ${services.length} services selected` : 'Your brief is empty so far. Tap a service to add it.'}</p>
       {items.length > 0 && (
         <ul className="mt-5 divide-y divide-line border-y border-line">
           {items.map((s) => getService(s) && (
@@ -29,7 +29,7 @@ function BriefPanel() {
           ))}
         </ul>
       )}
-      <Button to="/contact" className="mt-6 w-full">{items.length ? 'Continue to enquiry' : 'Not sure? Just ask'}</Button>
+      <Button to="/contact" className="mt-6 w-full">{items.length ? 'Continue to enquiry' : 'Not sure which you need? Ask us'}</Button>
     </aside>
   )
 }
@@ -56,7 +56,7 @@ export default function Services({ heading = true }) {
                   <p className="mt-3 max-w-xl text-mist">{s.line}</p>
                   <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
                     <AddToBrief slug={s.slug} title={s.title} />
-                    <Link to={`/services/${s.slug}`} className="ulink" aria-label={`Discover ${s.title}`}>Discover more</Link>
+                    <Link to={`/services/${s.slug}`} className="ulink" aria-label={`Discover ${s.title}`}>{s.linkLabel}</Link>
                   </div>
                 </div>
               </li>

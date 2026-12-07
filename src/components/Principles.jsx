@@ -8,7 +8,7 @@ export default function Principles() {
   return (
     <section className="section" aria-label="Why Mirellix">
       <div className="wrap grid gap-12 lg:grid-cols-12">
-        <div className="lg:col-span-4"><div className="lg:sticky lg:top-28"><Reveal as="h2" className="h-sec">House rules</Reveal><p className="lede mt-6 text-mist">Why choose Mirellix? Not because we call ourselves the best. Because you can hold us to these.</p></div></div>
+        <div className="lg:col-span-4"><div className="lg:sticky lg:top-28"><Reveal as="h2" className="h-sec">House rules</Reveal><p className="lede mt-6 text-mist">Why choose Mirellix? Not because we say we are the best. Because you can hold us to these.</p></div></div>
         <ul className="border-t border-line lg:col-span-8">
           {principles.map(([title, text], i) => (
             <li key={title} className="border-b border-line">
