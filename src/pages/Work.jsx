@@ -4,13 +4,13 @@ import Closing from '../components/Closing'
 import { PageHead } from '../components/ui'
 import { projects } from '../content/projects'
 
-const filters = ['All', 'Web design', 'Brand identity', 'UI/UX design', 'Product design']
+const filters = ['All', 'Fashion', 'Property', 'Architecture', 'Wellbeing', 'Food']
 export default function Work() {
   const [f, setF] = useState('All')
   const list = f === 'All' ? projects : projects.filter((p) => p.categories.includes(f))
   return (
     <>
-      <PageHead trail={[['Work', '/work']]} title="Work that shows its thinking.">These are concept projects written by us, plus our own identity and website. Client work will be added as it can be shown.</PageHead>
+      <PageHead trail={[['Work', '/work']]} title="Work that shows its thinking.">Five complete websites, each live. Open one, use it, and judge the thinking for yourself.</PageHead>
       <div className="wrap pb-32">
         <div role="group" aria-label="Filter projects" className="mb-10 flex flex-wrap gap-2">
           {filters.map((x) => <button key={x} type="button" aria-pressed={f === x} onClick={() => setF(x)} className={`min-h-11 rounded-full border px-5 text-[.9375rem] transition ${f === x ? 'border-sky bg-sky text-ink' : 'border-line hover:border-bone'}`}>{x}</button>)}

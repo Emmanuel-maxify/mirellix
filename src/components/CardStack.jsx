@@ -19,10 +19,10 @@ export default function CardStack() {
       <div className="wrap grid items-center gap-14 lg:grid-cols-[.8fr_1.2fr]">
         <div>
           <Reveal as="h2" className="h-sec">Look closer.</Reveal>
-          <p className="lede mt-6 text-mist">Phone screens, packaging and brand boards. Throw a card aside to see the next one.</p>
+          <p className="lede mt-6 text-mist">The same sites on a phone, and the details behind each one. Throw a card aside to see the next.</p>
           <div aria-live="polite" className="mt-8 border-l-4 pl-5" style={{ borderColor: p.tint }}>
             <h3 className="text-3xl">{p.name}</h3>
-            <p className="mt-1 text-mist">{p.kind} project. {p.deliverables.slice(0, 3).join(', ')}.</p>
+            <p className="mt-1 text-mist">{p.deliverables.slice(0, 3).join(', ')}.</p>
           </div>
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <button type="button" className="ctrl" aria-label="Previous card" disabled={i === 0} onClick={() => swiper?.slidePrev()}><ArrowLeft size={18} /></button>

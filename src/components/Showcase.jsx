@@ -24,8 +24,8 @@ export default function Showcase() {
   return (
     <section className="show section overflow-hidden" aria-label="Selected work">
       <div className="wrap mb-12 grid items-end gap-6 md:grid-cols-2">
-        <Reveal as="h2" className="h-sec">Work you can inspect</Reveal>
-        <p className="lede text-mist md:justify-self-end">Drag, swipe or use the arrow keys. These are concept and internal projects, each labelled, none presented as client work.</p>
+        <Reveal as="h2" className="h-sec">Five sites, live now.</Reveal>
+        <p className="lede text-mist md:justify-self-end">Each project is a complete website you can open and use. Drag, swipe or use the arrow keys to move between them.</p>
       </div>
       <div onPointerEnter={(e) => e.pointerType === 'mouse' && setHover(true)} onPointerLeave={() => setHover(false)}>
       <Swiper modules={[A11y, Autoplay, Keyboard, Parallax]} onSwiper={setSwiper} onSlideChange={(s) => setI(s.realIndex)}
@@ -38,7 +38,7 @@ export default function Showcase() {
               <div className="flex items-center justify-between gap-4 px-5 py-4 md:px-8 md:py-6">
                 <div data-swiper-parallax="-120">
                   <h3 className="text-3xl md:text-5xl">{p.name}</h3>
-                  <p className="text-sm text-mist md:text-base">{p.kind} project, {p.categories.join(' and ').toLowerCase()}</p>
+                  <p className="text-sm text-mist md:text-base">{p.categories.join(' and ').toLowerCase()}</p>
                 </div>
                 <span className="grid size-12 shrink-0 place-items-center rounded-full border border-line text-sky transition group-hover:rotate-45 md:size-14"><ArrowUpRight aria-hidden="true" /></span>
               </div>

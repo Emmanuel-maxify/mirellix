@@ -33,7 +33,7 @@ export default function ServicePage() {
       </section>
       {p && (
         <section className="wrap section">
-          <h2 className="h-sub mb-8">A related {p.kind.toLowerCase()} project</h2>
+          <h2 className="h-sub mb-8">A related project</h2>
           <Link to={`/work/${p.slug}`} className="group grid items-center gap-8 md:grid-cols-2">
             <div className="overflow-hidden rounded-xl"><WorkImage id={`${p.key}-1`} alt={p.images[0][1]} sizes="(min-width: 768px) 50vw, 100vw" className="transition duration-700 ease-lens group-hover:scale-105" /></div>
             <div><h3 className="h-sec group-hover:text-sky">{p.name}</h3><p className="lede mt-5 text-mist">{p.summary}</p></div>

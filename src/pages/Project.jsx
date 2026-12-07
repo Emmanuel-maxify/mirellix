@@ -16,12 +16,12 @@ export default function Project() {
   if (!p) return <NotFound />
   const i = projects.indexOf(p)
   const related = [1, 2].map((n) => projects[(i + n) % projects.length])
-  const facts = [['Type', p.kind === 'Concept' ? 'Concept project, not client work' : 'Internal Mirellix project'], ['Year', p.year], ['Disciplines', p.categories.join(', ')]]
+  const facts = [['Type', 'Website, designed and built by Mirellix'], ['Year', p.year], ['Disciplines', p.categories.join(', ')]]
   return (
     <article key={p.slug}>
       <header className="wrap pt-32 md:pt-44">
         <Breadcrumbs trail={[['Work', '/work'], [p.name, `/work/${p.slug}`]]} />
-        <h1 className="focus-in text-[clamp(3.5rem,13vw,12rem)]">{p.name}</h1>
+        <h1 className="focus-in text-[clamp(2.25rem,11.5vw,12rem)] [overflow-wrap:anywhere]">{p.name}</h1>
         <p className="lede rise mt-6 !max-w-2xl">{p.summary}</p>
         <dl className="mt-10 grid gap-6 border-t border-line pt-6 sm:grid-cols-3">
           {facts.map(([k, v]) => <div key={k}><dt className="text-sm text-mist">{k}</dt><dd className="mt-1">{v}</dd></div>)}
@@ -43,9 +43,9 @@ export default function Project() {
       </div>
       <div className="wrap pb-10">
         <Block title="Deliverables"><ul className="grid gap-x-8 sm:grid-cols-2">{p.deliverables.map((d) => <li key={d} className="border-b border-line py-3">{d}</li>)}</ul></Block>
-        <Block title="Outcomes">
-          {p.outcomes ? <ul>{p.outcomes.map((o) => <li key={o}>{o}</li>)}</ul> : <p className="text-mist">{p.kind === 'Concept' ? 'None to report. This is a concept, so it has not been launched or measured.' : 'No measured results are published for this project yet.'}</p>}
-          <div className="mt-8"><Button to="/contact">Start a similar project</Button></div>
+        <Block title="See it live">
+          <p className="lede !max-w-2xl">{p.outcomes ? p.outcomes.join(' ') : 'The best way to judge this project is to use it.'}</p>
+          <div className="mt-8 flex flex-wrap gap-3"><Button href={p.url}>Visit {p.name}</Button><Button to="/contact" line>Start a similar project</Button></div>
         </Block>
       </div>
       <section aria-labelledby="related" className="wrap border-t border-line py-20">
@@ -55,7 +55,7 @@ export default function Project() {
             <li key={r.slug}><Link to={`/work/${r.slug}`} className="group block">
               <div className="overflow-hidden rounded-xl"><WorkImage id={`${r.key}-1`} alt="" sizes="(min-width: 768px) 50vw, 100vw" className="transition duration-700 ease-lens group-hover:scale-105" /></div>
               <p className="mt-4 flex items-center justify-between font-display text-3xl">{r.name}<ArrowUpRight aria-hidden="true" /></p>
-              <p className="text-sm text-mist">{r.kind}: {r.categories.join(', ')}</p>
+              <p className="text-sm text-mist">{r.categories.join(', ')}</p>
             </Link></li>
           ))}
         </ul>
