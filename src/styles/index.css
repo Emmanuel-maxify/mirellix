@@ -60,10 +60,10 @@
   .todo { border: 1px dashed color-mix(in srgb, currentColor 45%, transparent); border-radius: .5rem; padding: .85rem 1rem; font-size: .9375rem; }
 
   .field label, .field legend { display: block; font-size: .9375rem; margin-bottom: .35rem; color: var(--color-mist); }
-  .field input:not([type=radio]), .field select, .field textarea { width: 100%; background: transparent; border: 0; border-bottom: 1px solid #5a74c4; padding: .7rem 0; font-size: 1.125rem; color: var(--color-bone); border-radius: 0; transition: border-color .25s; }
-  .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--color-sky); }
+  .field input:not([type=radio]), .field select, .field textarea { width: 100%; background: rgb(255 255 255 / .06); border: 0; padding: .8rem 1rem; font-size: 1.125rem; color: var(--color-bone); border-radius: .75rem; transition: box-shadow .25s, background .25s; }
+  .field input:focus, .field select:focus, .field textarea:focus { outline: none; background: rgb(255 255 255 / .09); box-shadow: 0 0 0 2px var(--color-sky); }
   .field select option { background: var(--color-slate); }
-  .field [aria-invalid="true"] { border-color: var(--color-danger) !important; }
+  .field [aria-invalid="true"] { box-shadow: 0 0 0 2px var(--color-danger) !important; }
   .field .err { color: var(--color-danger); font-size: .875rem; margin-top: .35rem; }
 }
 

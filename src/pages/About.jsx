@@ -15,7 +15,7 @@ export default function About() {
             <div className="mt-8 space-y-5 max-w-xl text-mist">
               {founder.story.map((p, i) => <p key={i} className={i === 0 ? 'lede text-bone' : ''}>{p}</p>)}
             </div>
-            <p className="mt-8 font-display text-xl">Max, Founder, Mirellix</p>
+            <p className="mt-8 font-display text-xl">Emmanuel, Founder, Mirellix</p>
             <div className="mt-8"><Button to="/contact">Tell us what you’re building</Button></div>
           </div>
         </div>

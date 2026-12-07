@@ -15,18 +15,18 @@ export const principles = [
 ]
 
 export const founder = {
-  name: 'Max',
+  name: 'Emmanuel',
   role: 'Founder',
-  intro: 'I’m Max. I run Mirellix from Nigeria, and I work with clients wherever they are.',
+  intro: 'I’m Emmanuel. I run Mirellix from Nigeria, and I work with clients wherever they are.',
   philosophy: 'The studio mark is an M and its reflection. That is the job: what people see should match what you have actually built.',
-  homeIntro: 'I’m Max, the founder of Mirellix.',
+  homeIntro: 'I’m Emmanuel, the founder of Mirellix.',
   homeStory: [
     'A business can be excellent and still look smaller than it is: a dated website, a logo stretched to fit, five shades of the same brand colour. Mirellix exists to close that gap.',
     'I design and build websites, brand identities and product interfaces so that what people see matches what you have actually built. You brief me directly and you hear from me directly, from the first conversation to launch.',
   ],
   homePhilosophy: 'The studio mark is an M and its reflection. That is the job: what people see should match what is real.',
   story: [
-    'I’m Max, and I run Mirellix.',
+    'I’m Emmanuel, and I run Mirellix.',
     'The studio began with an ordinary observation. Plenty of good businesses look smaller than they are. The work is excellent, the people are careful, the service is real. Then a customer visits the website, sees a dated page and a stretched logo, and quietly decides to look elsewhere. The business did nothing wrong. Its image just stopped keeping up with its quality.',
     'I wanted to close that gap, and to do it honestly. That word matters to me. It would be easy to make a business look bigger than it is. It is harder, and better, to make it look exactly as good as it is, so the customers who arrive are the ones who will stay.',
     'That idea is in the mark. The Mirellix logo is an M and its reflection. A reflection should be accurate: what people see should match what you have actually built. Everything we make is tested against that.',

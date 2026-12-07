@@ -7,7 +7,7 @@ const pages = {
   '/work': ['Work - Mirellix projects', 'Five live projects you can open and inspect. See the thinking behind our websites, brands and product designs.', 'Work'],
   '/services': ['Services - Websites, branding and UI/UX | Mirellix', 'Website design and development, brand identity and UI/UX design. Pick one service or several.', 'Services'],
   '/approach': ['How we work - Mirellix', 'Four clear stages: understand, strategise, create, deliver. Each ends with something you can read, click or use.', 'Approach'],
-  '/about': ['About Mirellix - A design and build studio in Nigeria', 'Meet Max, founder of Mirellix, and see why the studio is built on plain talk, careful craft and honest presentation.', 'About'],
+  '/about': ['About Mirellix - A design and build studio in Nigeria', 'Meet Emmanuel, founder of Mirellix, and see why the studio is built on plain talk, careful craft and honest presentation.', 'About'],
   '/contact': ['Contact Mirellix - Start your project', 'Tell us what you’re building. We reply within one working day. Email mirellix5@gmail.com.', 'Contact'],
   '/privacy': ['Privacy policy | Mirellix', 'How Mirellix handles the information you send through this website.', 'Privacy policy'],
 }

@@ -1,4 +1,4 @@
-import { Mail, MessageCircle, CalendarDays } from 'lucide-react'
+import { Mail, MessageCircle } from 'lucide-react'
 import { site, whatsappLabel } from '../config/site'
 import ContactForm from './ContactForm'
 import { Art, Reveal, whatsappLink } from './ui'
@@ -19,7 +19,7 @@ export default function Contact({ page }) {
           <ul className="mt-10 border-t border-line">
             <Channel icon={Mail} label="Email" value={site.email} href={site.email && `mailto:${site.email}`} />
             <Channel icon={MessageCircle} label="WhatsApp" value={site.whatsapp && whatsappLabel} href={whatsappLink('Hello Mirellix, I have a project in mind.')} />
-            {site.bookingUrl && <Channel icon={CalendarDays} label="Book a call" value="Choose a time" href={site.bookingUrl} />}
+
           </ul>
         </div>
         <div className="lg:col-span-6 lg:col-start-7"><ContactForm /></div>
