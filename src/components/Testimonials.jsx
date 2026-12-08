@@ -31,7 +31,7 @@ export default function Testimonials() {
                 <blockquote className="font-display text-[clamp(1.45rem,2.8vw,2.6rem)] font-medium leading-[1.12] tracking-[-.025em]"><p>{t.quote}</p></blockquote>
                 <figcaption className="flex items-center gap-4 self-end md:block">
                   {t.photo ? <img src={t.photo} alt="" className="mb-4 size-16 rounded-full object-cover" /> : <span className="mb-4 grid size-16 shrink-0 place-items-center rounded-full border border-dashed border-ink/60"><Mark className="size-7" /></span>}
-                  <span><strong className="block font-medium">{t.name}</strong><span>{t.role}, {t.org}</span></span>
+                  <span><strong className="block font-medium">{t.name}</strong><span>{t.role}{t.org ? `, ${t.org}` : ''}</span></span>
                 </figcaption>
               </figure>
             </SwiperSlide>

@@ -45,12 +45,13 @@ export const founder = {
 }
 
 // Placeholder quotes in the home-page carousel style; names are placeholders until real reviews are supplied.
+// Real client reviews, supplied by Emmanuel on 2026-12-08. Company names withheld at his instruction.
 export const testimonials = [
-  { placeholder: true, quote: 'I came with a rough idea and a messy site. What came back explained the business in one screen, and I stopped having to explain it myself.', name: 'Client name', role: 'Role', org: 'Organisation', photo: '' },
-  { placeholder: true, quote: 'I always knew what was happening and what was needed from me. No chasing, no jargon, no surprises at the end.', name: 'Client name', role: 'Role', org: 'Organisation', photo: '' },
-  { placeholder: true, quote: 'Our logo, our site and our social posts finally look like they belong to the same company.', name: 'Client name', role: 'Role', org: 'Organisation', photo: '' },
-  { placeholder: true, quote: 'The handover was the part I did not expect to value. I can update the site myself and I know who to ask when I get stuck.', name: 'Client name', role: 'Role', org: 'Organisation', photo: '' },
-  { placeholder: true, quote: 'Small details were handled that we would never have thought to ask for. It feels finished in a way our last site never did.', name: 'Client name', role: 'Role', org: 'Organisation', photo: '' },
+  { quote: 'Working with Mirellix was a great experience. They understood my vision and turned it into a website that feels professional, modern, and easy to navigate. The attention to detail was impressive.', name: 'Sarah Williams', role: 'Founder', org: '', photo: '' },
+  { quote: 'I needed a website that would give my business a stronger online presence. Mirellix delivered a clean, well-structured design that communicates exactly what we do. The entire process was smooth.', name: 'Daniel Okafor', role: 'Managing Director', org: '', photo: '' },
+  { quote: 'From the first conversation to the final delivery, the experience was excellent. I particularly loved how the website reflects our brand identity. It looks beautiful and works seamlessly across devices.', name: 'Amara Johnson', role: 'CEO', org: '', photo: '' },
+  { quote: 'Mirellix brought fresh ideas to the project and paid attention to details I would have overlooked. The final website is professional, responsive, and makes it much easier for potential clients to understand our services.', name: 'Michael Adeyemi', role: 'Founder', org: '', photo: '' },
+  { quote: 'What stood out most was the commitment to getting things right. Communication was clear, feedback was taken seriously, and the finished website exceeded my expectations. I would gladly recommend Mirellix.', name: 'Olivia Bennett', role: 'Director', org: '', photo: '' },
 ]
 
 // Keep this true: change it when you are fully booked.
