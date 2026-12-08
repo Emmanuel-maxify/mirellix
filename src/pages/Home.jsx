@@ -7,7 +7,7 @@ import CardStack from '../components/CardStack'
 import Process from '../components/Process'
 import Proof from '../components/Proof'
 import Principles from '../components/Principles'
-import Testimonials from '../components/Testimonials'
+import CaseStudy from '../components/CaseStudy'
 import Founder from '../components/Founder'
 import Contact from '../components/Contact'
 
@@ -23,7 +23,7 @@ export default function Home() {
       <Process />
       <Principles />
       <Proof />
-      <Testimonials />
+      <CaseStudy />
       <Founder />
       <Contact />
     </>
