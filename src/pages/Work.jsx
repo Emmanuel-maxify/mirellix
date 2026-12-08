@@ -10,7 +10,7 @@ export default function Work() {
   const list = f === 'All' ? projects : projects.filter((p) => p.categories.includes(f))
   return (
     <>
-      <PageHead trail={[['Work', '/work']]} title="Work that shows its thinking.">Five complete websites, each live. Open one, use it, and judge the thinking for yourself.</PageHead>
+      <PageHead trail={[['Work', '/work']]} title="Work that shows its thinking.">Five complete websites you can open and use. Projects built as self-initiated concepts are labelled that way.</PageHead>
       <div className="wrap pb-32">
         <div role="group" aria-label="Filter projects" className="mb-10 flex flex-wrap gap-2">
           {filters.map((x) => <button key={x} type="button" aria-pressed={f === x} onClick={() => setF(x)} className={`min-h-11 rounded-full border px-5 text-[.9375rem] transition ${f === x ? 'border-sky bg-sky text-ink' : 'border-line hover:border-bone'}`}>{x}</button>)}
