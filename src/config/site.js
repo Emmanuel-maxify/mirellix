@@ -22,6 +22,10 @@ export const site = {
 
 export const whatsappLabel = site.whatsapp.replace(/^(\d{3})(\d{3})(\d{3})(\d{4})$/, '+$1 $2 $3 $4')
 
+export const whatsappChatUrl = site.whatsapp
+  ? `https://wa.me/${site.whatsapp}?text=${encodeURIComponent("Hi Mirellix, I'd like a website for…")}`
+  : ''
+
 export const nav = [
   { label: 'Home', to: '/' },
   { label: 'Work', to: '/work' },
